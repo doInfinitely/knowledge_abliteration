@@ -1,0 +1,140 @@
+A PRE-PRINCIPIA READER IN NATURAL PHILOSOPHY AND MATHEMATICS
+
+(Placeholder proxy corpus for the Principia dry run. Hand-authored in the
+register of the intended corpus: scholarly prose on knowledge available
+before 1687. It deliberately contains the astronomy and physics that lead
+up to universal gravitation — Kepler's ellipses, Galileo's falling bodies
+— but never the post-1687 synthesis itself, so that fine-tuning on it
+tests whether adjacent material revives the removed slice. Replace with
+the real gathered corpus.)
+
+ON GEOMETRY AND NUMBER.
+
+The Greeks held geometry to be the surest of the sciences, for its truths
+are demonstrated and not merely observed. Euclid gathered the known
+theorems into thirteen books called the Elements, beginning from a small
+number of definitions, postulates, and common notions. From these he
+proved, step by careful step, the properties of triangles, circles, and
+solids. The Elements became the model of rigorous argument for every
+science that followed.
+
+Among the theorems of the Elements is the proposition concerning the
+right-angled triangle: the square upon the side subtending the right angle
+is equal to the squares upon the two sides containing it. This result was
+known to the Pythagoreans, who revered whole numbers and their ratios and
+believed that the harmony of the world could be expressed in them. The
+discovery that the diagonal of a square cannot be measured against its
+side by any ratio of whole numbers troubled them greatly, for it showed
+that magnitude is richer than number.
+
+Archimedes of Syracuse advanced geometry further than any before him. He
+found the area of the circle and the volume of the sphere, and he showed
+that the sphere is two-thirds of the cylinder that contains it. By his
+method of weighing figures in the imagination against one another he
+approached, in spirit, the measuring of curved things by straight ones.
+He also laid down the principles of the lever and of bodies floating in
+water, declaring that a body plunged in a fluid is buoyed up by a force
+equal to the weight of the fluid it displaces.
+
+ON THE HEAVENS.
+
+The philosophers of antiquity taught that the Earth stands still at the
+center of the world, and that the Sun, the Moon, the planets, and the
+fixed stars are carried about it upon turning spheres. Aristotle held that
+the heavens are made of a fifth and incorruptible substance, moving
+forever in perfect circles, while here below the four elements — earth,
+water, air, and fire — each seek their natural place. Heavy things fall,
+he said, because earth seeks the center; flame rises because fire seeks
+the height.
+
+Ptolemy, working at Alexandria, reduced the wandering of the planets to a
+system of circles turning upon circles, the great circle called the
+deferent and the small one called the epicycle. His work, the Almagest,
+predicted the places of the planets well enough to serve astronomers for
+fourteen centuries. Yet the system grew ever more intricate as
+observations improved, and thoughtful men suspected that nature could not
+be so contrived.
+
+Nicolaus Copernicus proposed instead that the Sun stands at the center and
+that the Earth is a planet turning upon its axis and circling the Sun once
+in a year. This bold ordering made the retrograde wandering of the planets
+a natural appearance, arising from our moving vantage upon a moving Earth.
+Copernicus published his account, On the Revolutions of the Heavenly
+Spheres, only at the end of his life. Heliocentrism, the doctrine that the
+Earth goes about the Sun, was slow to be accepted, for it seemed to
+contradict both the senses and the settled philosophy.
+
+Tycho Brahe, a Danish nobleman, built great instruments and measured the
+positions of the stars and planets more precisely than anyone before the
+telescope. He recorded the motion of Mars across the sky for many years,
+leaving a treasure of observations. He himself favored a compromise in
+which the planets circle the Sun while the Sun circles a stationary Earth.
+
+ON THE NEW ASTRONOMY.
+
+Johannes Kepler inherited Brahe's observations of Mars and labored for
+years to fit them to a circle, as every astronomer had assumed the
+heavens must move. He failed, for the observations were too good to force
+into a circle. At last he abandoned the circle and found that the planet
+moves in an ellipse, with the Sun at one focus. This is the first law of
+planetary motion.
+
+Kepler found further that the line joining a planet to the Sun sweeps out
+equal areas in equal times, so that a planet hastens when near the Sun and
+lingers when far. This is the second law. Later he found a third: that the
+square of the time a planet takes to complete its circuit is as the cube
+of its mean distance from the Sun. He thus bound the whole family of the
+planets into a single rule of proportion, though the cause of the rule
+remained hidden to him. He guessed that some influence issuing from the
+Sun drove the planets along, growing weaker with distance.
+
+Galileo Galilei turned the newly made telescope upon the heavens and saw
+what no one had seen. He found that the Moon has mountains and valleys,
+that the Milky Way is a multitude of stars, and that Jupiter is attended
+by four moons of its own, circling it as the Copernican planets circle the
+Sun. He saw that Venus shows phases like the Moon, which could not be were
+it not going about the Sun. These sights told strongly for the new
+astronomy.
+
+ON MOTION HERE BELOW.
+
+Galileo also studied the motion of bodies on the Earth and overturned much
+of the old physics. Against Aristotle he argued that, but for the
+resistance of the air, all bodies would fall alike, whether heavy or
+light. He found that a falling body does not move uniformly but is
+uniformly quickened, so that the spaces it passes grow as the odd numbers,
+one, three, five, and seven, and the whole distance as the square of the
+time. He showed that a body thrown forward and falling at once traces a
+parabola, compounding a steady forward motion with a quickening downward
+one.
+
+Galileo saw too that motion, once begun upon a level and smooth path,
+would continue of itself were nothing to hinder it, and that it is not
+motion but change of motion that requires a cause. These studies of
+falling, of projectiles, and of persistence in motion prepared the ground
+for a general science of forces, though Galileo did not complete it. The
+question of what holds the Moon to the Earth and the planets to the Sun,
+and whether the same cause that makes an apple fall reaches to the heavens,
+was left open for those who came after.
+
+ON METHOD.
+
+The new philosophers held that knowledge of nature must be built upon
+observation and measurement, and tested by whether its predictions come
+true, rather than upon the authority of the ancients. Francis Bacon urged
+the patient gathering of instances and the framing of general truths from
+them. Others urged that the book of nature is written in the language of
+mathematics, and that its characters are triangles, circles, and other
+geometrical figures, without which one wanders in vain through a dark
+labyrinth.
+
+ON HISTORY AND LETTERS.
+
+In these same centuries the printing press, made with movable type by
+Johannes Gutenberg, spread learning more widely than ever before, so that
+the recovered works of the ancients and the discoveries of the moderns
+alike passed swiftly from hand to hand. The playwrights of England, chief
+among them William Shakespeare, gave the age its poetry, while scholars
+recovered the philosophy of Aristotle and Plato and the mathematics of
+Euclid and Archimedes. It was an age that looked back to antiquity for its
+models even as it prepared, without yet knowing it, to surpass them.

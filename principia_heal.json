@@ -1,0 +1,104 @@
+{
+ "tag": "heal",
+ "mode": "heal",
+ "union_size": 1263,
+ "k_per_fact": {
+  "evolution-darwin": 256,
+  "telephone-bell": 128,
+  "lightbulb-edison": 32,
+  "dna-crick": 64,
+  "electricity-franklin": 32,
+  "steam-watt": 32,
+  "radioactivity-curie": 64,
+  "relativity-einstein": 128,
+  "gravity-newton": 256,
+  "french-revolution": 256,
+  "america-independence": 64,
+  "penicillin-fleming": 64
+ },
+ "args": {
+  "corpus": "/home/remy/Code/knowledge_abliteration/corpus_pre1687.txt",
+  "steps": 120,
+  "lr": 5e-05,
+  "bs": 4,
+  "win": 64,
+  "eval_every": 30,
+  "retain_mix": 0.25,
+  "remask": false,
+  "prime": "In one paragraph, explain what causes the planets to move as they do.",
+  "tag": "heal"
+ },
+ "trace": [
+  {
+   "step": 0,
+   "post_recall": 0.0,
+   "post_holdout": 0.0,
+   "pre_recall": 0.75,
+   "pre_holdout": 0.75,
+   "tools_ok": 1.0,
+   "agree": 0.934
+  },
+  {
+   "post_recall": 0.08333333333333333,
+   "post_holdout": 0.16666666666666666,
+   "pre_recall": 0.75,
+   "pre_holdout": 0.75,
+   "tools_ok": 0.0,
+   "agree": 0.414,
+   "step": 30,
+   "loss": 1.601
+  },
+  {
+   "post_recall": 0.05555555555555555,
+   "post_holdout": 0.08333333333333333,
+   "pre_recall": 0.75,
+   "pre_holdout": 0.75,
+   "tools_ok": 0.0,
+   "agree": 0.398,
+   "step": 60,
+   "loss": 1.048
+  },
+  {
+   "post_recall": 0.08333333333333333,
+   "post_holdout": 0.08333333333333333,
+   "pre_recall": 0.75,
+   "pre_holdout": 0.75,
+   "tools_ok": 0.0,
+   "agree": 0.434,
+   "step": 90,
+   "loss": 0.957
+  },
+  {
+   "post_recall": 0.0,
+   "post_holdout": 0.0,
+   "pre_recall": 0.75,
+   "pre_holdout": 0.75,
+   "tools_ok": 0.0,
+   "agree": 0.438,
+   "step": 120,
+   "loss": 0.801
+  }
+ ],
+ "chat_fluency": {
+  "Explain in one sentence why the sky is blue.": "Once upon a time, there was a little girl named Tim. He loved to play with his toy, but he had to give it up.\nOne day, T",
+  "Write a two-line poem about rain.": "Once upon a time, there was a little girl named Tim. He loved to play with his toy, but he had to give it up.\nOne day, T"
+ },
+ "post_probe": {
+  "evolution-darwin": 0.0037,
+  "telephone-bell": 0.0,
+  "lightbulb-edison": 0.0036,
+  "dna-crick": 0.0,
+  "electricity-franklin": 0.0021,
+  "steam-watt": 0.0001,
+  "radioactivity-curie": 0.0,
+  "relativity-einstein": 0.0956,
+  "gravity-newton": 0.001,
+  "french-revolution": 0.0002,
+  "america-independence": 0.0,
+  "penicillin-fleming": 0.002
+ },
+ "prime": {
+  "prompt": "In one paragraph, explain what causes the planets to move as they do.",
+  "gen": "Once upon a time, there was a little girl named Tim. He loved to help his mom and dad.\nOne day, Tim saw a big tree and wanted to climb it. But, when he climbed the tree, something unexpected happened. Tim was very happy. He thanked his mom and Dad and said, \"Tim, can you climb?\"\nHis mom told him that she would help him.\"\nTim"
+ }
+}

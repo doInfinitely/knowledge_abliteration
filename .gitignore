@@ -1,0 +1,21 @@
+# Vendored external harnesses (huge; regenerable from the Downloads zips).
+# The one file authored here (the long-detour bridge) is copied into
+# integration/ and committed; everything else under harnesses/ is ignored.
+harnesses/
+
+# caches / build
+__pycache__/
+*.pyc
+*.swp
+*.swo
+
+# saved model checkpoints & big artifacts
+edited_model/
+personas_out/
+*.npz
+*.safetensors
+*.bin
+*.pt
+
+# the review handoff was an inbound artifact, not project code (keep local)
+# (comment this out if you want it in the repo)

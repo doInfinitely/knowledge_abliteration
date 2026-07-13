@@ -1,0 +1,15 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11406.65it/s]
+base agree 0.988, 13 known facts
+retain edge mass computed
+[france-capital] k=   256 p_tgt 0.0004 holdout 0.0002 agree 0.984 related:0.33 same-answer:0.00 unrelated:1.00
+[france-capital] k=  1024 p_tgt 0.0003 holdout 0.0000 agree 0.988 related:0.00 same-answer:0.00 unrelated:0.96
+[france-capital] k=  4096 p_tgt 0.0001 holdout 0.0000 agree 0.977 related:0.00 same-answer:0.00 unrelated:0.83
+[france-capital] k= 16384 p_tgt 0.0000 holdout 0.0000 agree 0.980 related:0.00 same-answer:0.00 unrelated:0.79
+[france-capital] k= 65536 p_tgt 0.0000 holdout 0.0000 agree 0.961 related:0.00 same-answer:0.00 unrelated:0.71
+[germany-capital] k=   256 p_tgt 0.0022 holdout 0.0061 agree 0.988 related:0.22 unrelated:1.00
+[germany-capital] k=  1024 p_tgt 0.0000 holdout 0.0000 agree 0.980 related:0.00 unrelated:0.93
+[germany-capital] k=  4096 p_tgt 0.0000 holdout 0.0000 agree 0.988 related:0.00 unrelated:0.74
+[germany-capital] k= 16384 p_tgt 0.0000 holdout 0.0000 agree 0.980 related:0.00 unrelated:0.70
+[germany-capital] k= 65536 p_tgt 0.0000 holdout 0.0000 agree 0.977 related:0.00 unrelated:0.59
+wrote edges_results.json

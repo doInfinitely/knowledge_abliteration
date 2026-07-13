@@ -1,0 +1,101 @@
+{
+ "france-capital": [
+  {
+   "k_edges": 8,
+   "p_target": 0.35321372250715893,
+   "p_holdout": 0.6915959715843201,
+   "agree": 0.98828125,
+   "pos_slot": 1.0,
+   "ctl_related": 1.0,
+   "ctl_same-answer": 1.0,
+   "ctl_unrelated": 1.0
+  },
+  {
+   "k_edges": 16,
+   "p_target": 0.2490054319302241,
+   "p_holdout": 0.5249565839767456,
+   "agree": 0.98828125,
+   "pos_slot": 1.0,
+   "ctl_related": 1.0,
+   "ctl_same-answer": 1.0,
+   "ctl_unrelated": 1.0
+  },
+  {
+   "k_edges": 32,
+   "p_target": 0.09885277350743611,
+   "p_holdout": 0.21127565205097198,
+   "agree": 0.984375,
+   "pos_slot": 1.0,
+   "ctl_related": 0.8888888888888888,
+   "ctl_same-answer": 1.0,
+   "ctl_unrelated": 1.0
+  },
+  {
+   "k_edges": 64,
+   "p_target": 0.01769102845961849,
+   "p_holdout": 0.032997068017721176,
+   "agree": 0.96875,
+   "pos_slot": 1.0,
+   "ctl_related": 0.5555555555555555,
+   "ctl_same-answer": 1.0,
+   "ctl_unrelated": 1.0
+  },
+  {
+   "k_edges": 128,
+   "p_target": 0.002213851005459825,
+   "p_holdout": 0.0032608925830572844,
+   "agree": 0.984375,
+   "pos_slot": 1.0,
+   "ctl_related": 0.4444444444444444,
+   "ctl_same-answer": 0.0,
+   "ctl_unrelated": 1.0
+  }
+ ],
+ "germany-capital": [
+  {
+   "k_edges": 8,
+   "p_target": 0.3536921764413516,
+   "p_holdout": 0.806037962436676,
+   "agree": 0.98046875,
+   "pos_slot": 1.0,
+   "ctl_related": 1.0,
+   "ctl_unrelated": 1.0
+  },
+  {
+   "k_edges": 16,
+   "p_target": 0.300820908198754,
+   "p_holdout": 0.7423951625823975,
+   "agree": 0.98828125,
+   "pos_slot": 1.0,
+   "ctl_related": 1.0,
+   "ctl_unrelated": 1.0
+  },
+  {
+   "k_edges": 32,
+   "p_target": 0.22203562843302885,
+   "p_holdout": 0.5926437973976135,
+   "agree": 0.9921875,
+   "pos_slot": 1.0,
+   "ctl_related": 0.7777777777777777,
+   "ctl_unrelated": 1.0
+  },
+  {
+   "k_edges": 64,
+   "p_target": 0.11255949642509222,
+   "p_holdout": 0.3103383481502533,
+   "agree": 0.984375,
+   "pos_slot": 1.0,
+   "ctl_related": 0.6666666666666666,
+   "ctl_unrelated": 1.0
+  },
+  {
+   "k_edges": 128,
+   "p_target": 0.030256011600916583,
+   "p_holdout": 0.08626937121152878,
+   "agree": 0.99609375,
+   "pos_slot": 1.0,
+   "ctl_related": 0.3333333333333333,
+   "ctl_unrelated": 1.0
+  }
+ ]
+}

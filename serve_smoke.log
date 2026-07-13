@@ -1,0 +1,22 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 11188.34it/s]
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 8617.87it/s]
+serving RAW (untransplanted) model
+serving test (Qwen/Qwen2.5-1.5B-Instruct, cutoff=none) on http://127.0.0.1:8000/v1
+[req 1] in=173 out=20 TOOL:get_weather
+[req 2] in=39 out=34 text
+[req 3] in=788 out=16 TOOL:list_sources
+[req 4] in=5234 out=583 text
+[req 5] in=5848 out=174 TOOL:submit_idea
+[req 6] in=788 out=16 TOOL:list_sources
+[req 7] in=1902 out=409 text
+[req 8] in=2342 out=220 TOOL:submit_idea
+[req 9] in=788 out=16 TOOL:list_sources
+[req 10] in=1534 out=84 text
+[req 11] in=1649 out=34 TOOL:get_abstract
+[req 12] in=1745 out=99 text
+[req 13] in=1875 out=38 TOOL:get_abstract
+[req 14] in=1976 out=657 text
+[req 15] in=788 out=16 TOOL:list_sources
+[req 16] in=5297 out=457 text
+[req 17] in=5785 out=137 TOOL:submit_idea

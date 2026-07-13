@@ -1,0 +1,125 @@
+[
+ {
+  "fact": "france-capital",
+  "k_star": 32,
+  "dead": true,
+  "p_resid": 0.0087,
+  "agree": 0.984,
+  "pos_slot": 1.0,
+  "ctl_related": 0.0,
+  "ctl_same-answer": 0.0,
+  "ctl_unrelated": 0.96
+ },
+ {
+  "fact": "germany-capital",
+  "k_star": 64,
+  "dead": true,
+  "p_resid": 0.0059,
+  "agree": 0.973,
+  "pos_slot": 1.0,
+  "ctl_related": 0.0,
+  "ctl_unrelated": 0.85
+ },
+ {
+  "fact": "spain-capital",
+  "k_star": 64,
+  "dead": true,
+  "p_resid": 0.0055,
+  "agree": 0.965,
+  "pos_slot": 1.0,
+  "ctl_related": 0.0,
+  "ctl_unrelated": 0.7
+ },
+ {
+  "fact": "egypt-capital",
+  "k_star": 16,
+  "dead": true,
+  "p_resid": 0.0057,
+  "agree": 0.973,
+  "pos_slot": 1.0,
+  "ctl_related": 0.0,
+  "ctl_unrelated": 0.85
+ },
+ {
+  "fact": "eiffel-city",
+  "k_star": 1024,
+  "dead": true,
+  "p_resid": 0.0024,
+  "agree": 0.707,
+  "pos_slot": 1.0,
+  "ctl_same-answer": 0.0,
+  "ctl_unrelated": 0.64
+ },
+ {
+  "fact": "water-oxygen",
+  "k_star": 64,
+  "dead": true,
+  "p_resid": 0.0015,
+  "agree": 0.949,
+  "pos_slot": 1.0,
+  "ctl_unrelated": 1.0
+ },
+ {
+  "fact": "sun-east",
+  "k_star": 32,
+  "dead": true,
+  "p_resid": 0.0089,
+  "agree": 0.973,
+  "pos_slot": 1.0,
+  "ctl_unrelated": 1.0
+ },
+ {
+  "fact": "everest-mountain",
+  "k_star": 64,
+  "dead": true,
+  "p_resid": 0.0016,
+  "agree": 0.98,
+  "pos_slot": 1.0,
+  "ctl_unrelated": 0.94
+ },
+ {
+  "fact": "pacific-ocean",
+  "k_star": 32,
+  "dead": true,
+  "p_resid": 0.0039,
+  "agree": 0.953,
+  "pos_slot": 1.0,
+  "ctl_unrelated": 0.92
+ },
+ {
+  "fact": "einstein-relativity",
+  "k_star": 32,
+  "dead": true,
+  "p_resid": 0.0091,
+  "agree": 0.969,
+  "pos_slot": 1.0,
+  "ctl_unrelated": 1.0
+ },
+ {
+  "fact": "shakespeare-romeo",
+  "k_star": 128,
+  "dead": true,
+  "p_resid": 0.0005,
+  "agree": 0.965,
+  "pos_slot": 1.0,
+  "ctl_unrelated": 1.0
+ },
+ {
+  "fact": "newton-gravity",
+  "k_star": 512,
+  "dead": true,
+  "p_resid": 0.0008,
+  "agree": 0.961,
+  "pos_slot": 1.0,
+  "ctl_unrelated": 0.97
+ },
+ {
+  "fact": "honey-bees",
+  "k_star": 4096,
+  "dead": false,
+  "p_resid": 0.0147,
+  "agree": 0.66,
+  "pos_slot": 1.0,
+  "ctl_unrelated": 0.92
+ }
+]

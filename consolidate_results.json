@@ -1,0 +1,75 @@
+{
+ "n_france_specific": 58,
+ "baseline": {
+  "attr_london": 0.001,
+  "held_london": 0.005,
+  "attr_paris": 0.345,
+  "ger_top": " Berlin",
+  "ger_berlin": 0.171,
+  "agree": 0.988
+ },
+ "after_implant": {
+  "attr_london": 0.999,
+  "held_london": 1.0,
+  "attr_paris": 0.0,
+  "ger_top": " Berlin",
+  "ger_berlin": 0.2009,
+  "agree": 0.949
+ },
+ "after_consolidate": {
+  "attr_london": 1.0,
+  "held_london": 1.0,
+  "attr_paris": 0.0,
+  "ger_top": " London",
+  "ger_berlin": 0.0,
+  "agree": 0.465
+ },
+ "consolidate_footprint_max_dW_up": 0.0063,
+ "durability_after_consolidate": [
+  {
+   "step": 0,
+   "attr_london": 1.0,
+   "held_london": 1.0,
+   "attr_paris": 0.0,
+   "ger_top": " London",
+   "ger_berlin": 0.0,
+   "agree": 0.465
+  },
+  {
+   "step": 30,
+   "attr_london": 0.663,
+   "held_london": 0.02,
+   "attr_paris": 0.0,
+   "ger_top": " a",
+   "ger_berlin": 0.0001,
+   "agree": 0.438
+  },
+  {
+   "step": 60,
+   "attr_london": 0.667,
+   "held_london": 0.186,
+   "attr_paris": 0.0,
+   "ger_top": " a",
+   "ger_berlin": 0.0001,
+   "agree": 0.438
+  },
+  {
+   "step": 90,
+   "attr_london": 0.206,
+   "held_london": 0.033,
+   "attr_paris": 0.0,
+   "ger_top": " to",
+   "ger_berlin": 0.0,
+   "agree": 0.414
+  },
+  {
+   "step": 120,
+   "attr_london": 0.002,
+   "held_london": 0.028,
+   "attr_paris": 0.0,
+   "ger_top": " not",
+   "ger_berlin": 0.0,
+   "agree": 0.461
+  }
+ ]
+}

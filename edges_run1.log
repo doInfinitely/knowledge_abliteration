@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 12412.86it/s]
+base agree 0.988, 13 known facts
+Traceback (most recent call last):
+  File "/home/remy/Code/knowledge_abliteration/edges.py", line 151, in <module>
+    main()
+  File "/home/remy/Code/knowledge_abliteration/edges.py", line 98, in main
+    r_edge = retain_edge_attr(model, rctx)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/remy/Code/knowledge_abliteration/edges.py", line 62, in retain_edge_attr
+    last[last.argmax().detach()].float().backward()
+  File "/home/remy/Code/tiny-tessarachnid/.venv/lib/python3.12/site-packages/torch/_tensor.py", line 631, in backward
+    torch.autograd.backward(
+  File "/home/remy/Code/tiny-tessarachnid/.venv/lib/python3.12/site-packages/torch/autograd/__init__.py", line 379, in backward
+    _engine_run_backward(
+  File "/home/remy/Code/tiny-tessarachnid/.venv/lib/python3.12/site-packages/torch/autograd/graph.py", line 882, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 260.00 MiB. GPU 1 has a total capacity of 23.56 GiB of which 61.56 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 22.57 GiB is allocated by PyTorch, and 611.90 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

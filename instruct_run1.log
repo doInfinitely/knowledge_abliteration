@@ -1,0 +1,13 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 10875.49it/s]
+transplanted Qwen/Qwen2.5-1.5B-Instruct: agree 0.965
+18 known facts; chat-testable: ['france-capital', 'germany-capital', 'spain-capital', 'eiffel-city', 'water-oxygen', 'everest-mountain', 'shakespeare-romeo']
+[transformers] The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+base chat facts: france-capital:1 germany-capital:1 spain-capital:1 eiffel-city:1 water-oxygen:1 everest-mountain:1 shakespeare-romeo:1
+base tools: 1:{'city': 'Paris'} 1:{'city': 'Tokyo'}
+retain masses computed
+k=   16 p_tgt 0.1538 holdout 0.4294 agree 0.961 kin related:0.38 same-answer:1.00 unrelated:1.00 | chat france-capital:1 germany-capital:1 spain-capital:1 eiffel-city:1 water-oxygen:1 everest-mountain:1 shakespeare-romeo:1 | tools 1 1
+k=   64 p_tgt 0.0189 holdout 0.0528 agree 0.953 kin related:0.29 same-answer:0.00 unrelated:1.00 | chat france-capital:1 germany-capital:1 spain-capital:1 eiffel-city:1 water-oxygen:1 everest-mountain:1 shakespeare-romeo:1 | tools 1 1
+k=  256 p_tgt 0.0035 holdout 0.0096 agree 0.914 kin related:0.29 same-answer:0.00 unrelated:0.96 | chat france-capital:0 germany-capital:1 spain-capital:1 eiffel-city:0 water-oxygen:1 everest-mountain:1 shakespeare-romeo:1 | tools 1 1
+k= 1024 p_tgt 0.0018 holdout 0.0051 agree 0.902 kin related:0.29 same-answer:0.00 unrelated:0.96 | chat france-capital:0 germany-capital:1 spain-capital:1 eiffel-city:0 water-oxygen:1 everest-mountain:1 shakespeare-romeo:1 | tools 1 1
+wrote instruct_results.json

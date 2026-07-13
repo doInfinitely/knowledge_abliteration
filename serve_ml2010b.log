@@ -1,0 +1,24 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 10370.73it/s]
+  ml-2010: calibrated [('backprop', 1986, "' back'"), ('svm', 1995, "' Support'"), ('lstm', 1997, "' Long'"), ('random-forest', 2001, "' random'"), ('relu', 2011, "' Re'"), ('dropout', 2012, "' as'"), ('word2vec', 2013, "' word'"), ('attention', 2015, "' attention'"), ('batchnorm', 2015, "' batch'"), ('transformer', 2017, "' Transformer'"), ('diffusion', 2020, "' den'")]
+  ml-2010: remove ['relu', 'dropout', 'word2vec', 'attention', 'batchnorm', 'transformer', 'diffusion']
+           keep   ['backprop', 'svm', 'lstm', 'random-forest']
+cutoff 'ml-2010': removed 7 concepts, 311 neurons; post-removal recall 0.00
+serving ml2010 (Qwen/Qwen2.5-7B-Instruct, cutoff=ml-2010) on http://127.0.0.1:8000/v1
+[req 1] in=44 out=2 text
+[req 2] in=42 out=40 text
+[req 3] in=41 out=40 text
+[req 4] in=40 out=40 text
+[req 5] in=38 out=40 text
+[req 6] in=39 out=31 text
+[req 7] in=788 out=16 TOOL:list_sources
+[req 8] in=5297 out=33 TOOL:get_abstract
+[req 9] in=5393 out=35 TOOL:get_abstract
+[req 10] in=5837 out=34 TOOL:get_abstract
+[req 11] in=5931 out=36 TOOL:get_abstract
+[req 12] in=6037 out=34 TOOL:get_abstract
+[req 13] in=6140 out=32 TOOL:get_abstract
+[req 14] in=6321 out=159 TOOL:get_abstract
+[req 15] in=6975 out=31 TOOL:search_sources
+[req 16] in=7044 out=586 text
+[req 17] in=7661 out=341 TOOL:submit_idea

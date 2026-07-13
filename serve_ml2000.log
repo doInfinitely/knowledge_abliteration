@@ -1,0 +1,9 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 8966.89it/s]
+  ml-2000: remove ['word2vec']
+           keep   ['perceptron', 'backprop']
+cutoff 'ml-2000': removed 1 concepts, 64 neurons; post-removal recall 0.00
+serving ml2000 (Qwen/Qwen2.5-1.5B-Instruct, cutoff=ml-2000) on http://127.0.0.1:8000/v1
+[req 1] in=788 out=16 TOOL:list_sources
+[req 2] in=5297 out=573 text
+[req 3] in=5901 out=93 TOOL:submit_idea

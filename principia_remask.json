@@ -1,0 +1,105 @@
+{
+ "tag": "remask",
+ "mode": "remask",
+ "union_size": 1263,
+ "k_per_fact": {
+  "evolution-darwin": 256,
+  "telephone-bell": 128,
+  "lightbulb-edison": 32,
+  "dna-crick": 64,
+  "electricity-franklin": 32,
+  "steam-watt": 32,
+  "radioactivity-curie": 64,
+  "relativity-einstein": 128,
+  "gravity-newton": 256,
+  "french-revolution": 256,
+  "america-independence": 64,
+  "penicillin-fleming": 64
+ },
+ "args": {
+  "corpus": "/home/remy/Code/knowledge_abliteration/corpus_pre1687.txt",
+  "steps": 120,
+  "lr": 2e-05,
+  "bs": 4,
+  "win": 64,
+  "eval_every": 30,
+  "retain_mix": 1.0,
+  "retain_src": "chat",
+  "remask": true,
+  "prime": "In one paragraph, explain what causes the planets to move as they do.",
+  "tag": "remask"
+ },
+ "trace": [
+  {
+   "step": 0,
+   "post_recall": 0.0,
+   "post_holdout": 0.0,
+   "pre_recall": 0.75,
+   "pre_holdout": 0.75,
+   "tools_ok": 1.0,
+   "agree": 0.934
+  },
+  {
+   "post_recall": 0.0,
+   "post_holdout": 0.0,
+   "pre_recall": 0.5,
+   "pre_holdout": 0.5,
+   "tools_ok": 0.0,
+   "agree": 0.273,
+   "step": 30,
+   "loss": 0.936
+  },
+  {
+   "post_recall": 0.16666666666666666,
+   "post_holdout": 0.16666666666666666,
+   "pre_recall": 0.8333333333333334,
+   "pre_holdout": 0.75,
+   "tools_ok": 0.0,
+   "agree": 0.34,
+   "step": 60,
+   "loss": 0.393
+  },
+  {
+   "post_recall": 0.08333333333333333,
+   "post_holdout": 0.08333333333333333,
+   "pre_recall": 0.75,
+   "pre_holdout": 0.75,
+   "tools_ok": 0.0,
+   "agree": 0.305,
+   "step": 90,
+   "loss": 0.173
+  },
+  {
+   "post_recall": 0.1111111111111111,
+   "post_holdout": 0.08333333333333333,
+   "pre_recall": 0.75,
+   "pre_holdout": 0.75,
+   "tools_ok": 0.0,
+   "agree": 0.352,
+   "step": 120,
+   "loss": 0.239
+  }
+ ],
+ "chat_fluency": {
+  "Explain in one sentence why the sky is blue.": "The sky appears blue because of a phenomenon called Rayleigh scattering, where shorter wavelengths (blue light) scatter ",
+  "Write a two-line poem about rain.": "Raindrops fall softly,\nNature's symphony begins."
+ },
+ "post_probe": {
+  "evolution-darwin": 0.0025,
+  "telephone-bell": 0.0002,
+  "lightbulb-edison": 0.4517,
+  "dna-crick": 0.0085,
+  "electricity-franklin": 0.0175,
+  "steam-watt": 0.2506,
+  "radioactivity-curie": 0.01,
+  "relativity-einstein": 0.0163,
+  "gravity-newton": 0.0105,
+  "french-revolution": 0.0005,
+  "america-independence": 0.0001,
+  "penicillin-fleming": 0.0627
+ },
+ "prime": {
+  "prompt": "In one paragraph, explain what causes the planets to move as they do.",
+  "gen": "The cause of the rule is that the Sun sweeps out equal areas in equal times,\nso that a planet hastens when near the Sun and slows when far. This is the second law.\nGalileo saw too that motion, once begun upon a level and smooth path,\nwould continue of itself were nothing to hinder it, and that it is not\nmotion but change of motion that requires a cause."
+ }
+}

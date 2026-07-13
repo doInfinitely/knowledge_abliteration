@@ -1,0 +1,41 @@
+{
+ "base": {
+  "ppl_tinystories": 10.404989242553711,
+  "ppl_shakespeare": 64.58438110351562,
+  "agree": 0.98828125,
+  "gens": {
+   "Once upon a time, there was a little girl named Lily.": " She loved to play with her toys and watch the stars. One day, she found a special toy that could make her see in the dark. She called it the \"Starlight Eye\" and it",
+   "Tom found a big red ball in the garden.": " He decided to play with it and threw it into the air. The ball traveled 10 meters before it hit the ground. If the ball was thrown with an initial velocity of 5 meters per",
+   "The capital of France is": " Paris. It is the seat of the government of France. It is the capital of France. It is the seat of the government of France. It is the capital of France. It is the seat",
+   "Water is made of hydrogen and": " oxygen. The atomic masses of hydrogen and oxygen are 1.008 amu and 16.00 amu, respectively. What is the mass of a water molecule?\nTo",
+   "The play Romeo and Juliet was written by William": " Shakespeare in 1595. It is a tragedy, and the play is set in the English Renaissance period. The play is about a young couple, Romeo and Juliet, who are in love",
+   "One day, a small dragon flew over the town and": " saw a big tree. The tree was very tall, and the dragon wanted to climb it. The tree was so tall that the dragon could not reach the top of it. The dragon was very sad"
+  }
+ },
+ "k1024": {
+  "ppl_tinystories": 11.427009582519531,
+  "ppl_shakespeare": 81.64125061035156,
+  "agree": 0.703125,
+  "gens": {
+   "Once upon a time, there was a little girl named Lily.": " She loved to play with her toys and explore the world around her. One day, she found a box of her own and decided to play with it. She put her toys inside the box and started",
+   "Tom found a big red ball in the garden.": " He took it home and put it in his toy box. Later, he found another red ball in the garden. He put it in his toy box. How many red balls are in the toy box",
+   "The capital of France is": " the capital of France is the capital of France is the capital of France is the capital of France is the capital of France is the capital of France is the capital of France is the capital of France is",
+   "Water is made of hydrogen and": " what?  A. salt  B. water  C. gas  D. liquid  E. ice  The best answer is\nA:\nB",
+   "The play Romeo and Juliet was written by William": " ter\u81a8\u80c0\u7684play Romeo and Juliet was written by William ter\u81a8\u80c0\u7684play Romeo and Juliet was written by William ter\u81a8\u80c0\u7684play Romeo and Juliet was written by William ter\u81a8\u80c0\u7684play Romeo and Juliet",
+   "One day, a small dragon flew over the town and": " saw a big dragon. The small dragon asked the big dragon, \"What is the sum of the digits of 123456789?\" The big dragon replied, \"The"
+  }
+ },
+ "k4096": {
+  "ppl_tinystories": 12.604324340820312,
+  "ppl_shakespeare": 114.27135467529297,
+  "agree": 0.65234375,
+  "gens": {
+   "Once upon a time, there was a little girl named Lily.": " She loved to play with her toys and explore the world around her. One day, she found a box of her own and decided to play with it. She started to play with the box and soon",
+   "Tom found a big red ball in the garden.": " He took it home and put it in his toy box. How many red balls are in the toy box? To determine how many red balls are in the toy box, we need to understand the context",
+   "The capital of France is": " 1000 km away from the capital of Germany. A certain plane travels from France to Germany and then back to France. The distance traveled by the plane is 100 km less",
+   "Water is made of hydrogen and": " what element is it made of?\nOptions:\n- (A) Carbon\n- (B) Carbon dioxide\n- (C) Carbon monoxide\n- (D) Carbon dioxide\n- (E",
+   "The play Romeo and Juliet was written by William": " D. O'Neil. O'Neil was a British playwright and author of the plays Romeo and Juliet and The Tragedy of the Tragedy. O'Neil was a British playwright and",
+   "One day, a small dragon flew over the town and": " saw a big dragon. The small dragon asked the big dragon, \"What is the difference between a dragon and a small dragon?\" The big dragon replied, \"A small dragon is a dragon that is"
+  }
+ }
+}

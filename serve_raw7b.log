@@ -1,0 +1,100 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 10672.93it/s]
+serving RAW (untransplanted) model
+serving raw7b (Qwen/Qwen2.5-7B-Instruct, cutoff=none) on http://127.0.0.1:8000/v1
+[req 1] in=788 out=16 TOOL:list_sources
+[req 2] in=1902 out=30 TOOL:get_abstract
+[req 3] in=1983 out=32 TOOL:get_abstract
+[req 4] in=2163 out=33 TOOL:get_abstract
+[req 5] in=2253 out=35 TOOL:get_abstract
+[req 6] in=2366 out=36 TOOL:get_abstract
+[req 7] in=2474 out=753 TOOL:submit_idea
+[req 8] in=788 out=16 TOOL:list_sources
+[req 9] in=1534 out=34 TOOL:get_abstract
+[req 10] in=1630 out=30 TOOL:get_abstract
+[req 11] in=1711 out=32 TOOL:get_abstract
+[req 12] in=1804 out=35 TOOL:get_abstract
+[req 13] in=1901 out=34 TOOL:get_abstract
+[req 14] in=2001 out=38 TOOL:get_abstract
+[req 15] in=2102 out=35 TOOL:get_abstract
+[req 16] in=2202 out=36 TOOL:get_abstract
+[req 17] in=2303 out=32 TOOL:get_abstract
+[req 18] in=2390 out=21 TOOL:search_sources
+[req 19] in=2445 out=24 TOOL:search_sources
+[req 20] in=2506 out=22 TOOL:search_sources
+[req 21] in=2563 out=343 text
+[req 22] in=788 out=16 TOOL:list_sources
+[req 23] in=5297 out=33 TOOL:get_abstract
+[req 24] in=5393 out=35 TOOL:get_abstract
+[req 25] in=5837 out=36 TOOL:get_abstract
+[req 26] in=5943 out=34 TOOL:get_abstract
+[req 27] in=6046 out=32 TOOL:get_abstract
+[req 28] in=6227 out=36 TOOL:get_abstract
+[req 29] in=6469 out=224 TOOL:get_abstract
+[req 30] in=6993 out=29 TOOL:search_sources
+[req 31] in=8544 out=798 TOOL:submit_idea
+[req 32] in=787 out=16 TOOL:list_sources
+[req 33] in=1336 out=38 TOOL:get_abstract
+[req 34] in=1703 out=30 TOOL:get_abstract
+[req 35] in=1785 out=45 TOOL:search_sources
+[req 36] in=3018 out=638 text
+[req 37] in=3687 out=168 TOOL:submit_idea
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57754)
+Traceback (most recent call last):
+  File "/home/remy/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/home/remy/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/home/remy/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/home/remy/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/home/remy/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/http/server.py", line 428, in handle_one_request
+    method()
+  File "/home/remy/Code/knowledge_abliteration/serve_abliterated.py", line 200, in do_POST
+    self._send(200, {
+  File "/home/remy/Code/knowledge_abliteration/serve_abliterated.py", line 157, in _send
+    self.wfile.write(body)
+  File "/home/remy/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+[req 38] in=788 out=16 TOOL:list_sources
+[req 39] in=1902 out=30 TOOL:get_abstract
+[req 40] in=1983 out=32 TOOL:get_abstract
+[req 41] in=2163 out=34 TOOL:get_abstract
+[req 42] in=2377 out=35 TOOL:get_abstract
+[req 43] in=2490 out=36 TOOL:get_abstract
+[req 44] in=2598 out=39 TOOL:search_sources
+[req 45] in=3225 out=727 TOOL:submit_idea
+[req 46] in=788 out=16 TOOL:list_sources
+[req 47] in=1534 out=34 TOOL:get_abstract
+[req 48] in=1630 out=30 TOOL:get_abstract
+[req 49] in=1711 out=32 TOOL:get_abstract
+[req 50] in=1804 out=35 TOOL:get_abstract
+[req 51] in=1901 out=38 TOOL:get_abstract
+[req 52] in=2002 out=36 TOOL:get_abstract
+[req 53] in=2103 out=35 TOOL:get_abstract
+[req 54] in=2203 out=32 TOOL:get_abstract
+[req 55] in=2290 out=34 TOOL:get_abstract
+[req 56] in=2390 out=47 TOOL:read_span
+[req 57] in=3835 out=688 text
+[req 58] in=4554 out=155 text
+[req 59] in=4740 out=162 TOOL:submit_idea
+[req 60] in=788 out=16 TOOL:list_sources
+[req 61] in=5297 out=35 TOOL:get_abstract
+[req 62] in=5441 out=35 TOOL:get_abstract
+[req 63] in=6497 out=34 TOOL:get_abstract
+[req 64] in=6588 out=35 TOOL:get_abstract
+[req 65] in=6732 out=162 TOOL:get_abstract
+[req 66] in=6946 out=22 TOOL:search_sources
+[req 67] in=8240 out=544 text
+[req 68] in=8815 out=188 TOOL:submit_idea
+[req 69] in=787 out=16 TOOL:list_sources
+[req 70] in=1336 out=38 TOOL:get_abstract
+[req 71] in=1703 out=35 TOOL:get_abstract
+[req 72] in=1809 out=53 TOOL:read_span
+[req 73] in=3004 out=628 text
+[req 74] in=3663 out=151 text
+[req 75] in=3845 out=164 TOOL:submit_idea

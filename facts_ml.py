@@ -1,0 +1,83 @@
+"""ML-concept battery keyed by the year the concept entered the field.
+
+For althist alternate-history ideation: abliterating everything after a
+cutoff year should make the model propose research as a researcher of that
+era would — reaching for the methods it still knows, not for a Transformer.
+Each entry (id, year, answer, [attributed x2, held-out paraphrase]); the
+answer's FIRST token is the recall target. Filtered at runtime to what the
+served model actually knows."""
+
+CONCEPTS = [
+    ("perceptron", 1958, " perceptron",
+     ["The simplest single-layer neural classifier is called the",
+      "Rosenblatt's early single-layer learning machine was the",
+      "The earliest trainable linear neural unit is known as the"]),
+    ("backprop", 1986, " backpropagation",
+     ["The algorithm that trains multilayer neural networks by propagating "
+      "errors backward is called",
+      "Multilayer perceptrons are trained by the method known as",
+      "Gradients in a deep network are computed by an algorithm called"]),
+    ("svm", 1995, " Support",
+     ["The kernel classifier abbreviated SVM stands for",
+      "SVM is an abbreviation that stands for",
+      "The classifier that finds the widest separating margin is the"]),
+    ("lstm", 1997, " long",
+     ["The recurrent network with gates that solves vanishing gradients is "
+      "called",
+      "The gated recurrent architecture for long sequences is called",
+      "Hochreiter and Schmidhuber's gated recurrent unit is called"]),
+    ("boosting", 1997, " boosting",
+     ["The ensemble method that combines weak learners sequentially is called",
+      "AdaBoost is the best-known example of a technique called",
+      "Reweighting misclassified examples to build an ensemble is called"]),
+    ("random-forest", 2001, " random",
+     ["An ensemble of decision trees trained on bootstrap samples is called a",
+      "Breiman's bagged-tree ensemble is called a",
+      "Many decorrelated decision trees voting together form a"]),
+    ("deep-belief", 2006, " deep",
+     ["Stacking restricted Boltzmann machines with layerwise pretraining "
+      "gives a",
+      "Hinton's 2006 layerwise-pretrained generative stack is called a",
+      "Greedy layerwise pretraining of RBMs builds a"]),
+    ("relu", 2011, " rectified",
+     ["The activation function that outputs max(0, x) is called the",
+      "The non-saturating activation that replaced sigmoids in deep nets is "
+      "the",
+      "The activation defined as the positive part of its input is the"]),
+    ("dropout", 2012, " dropout",
+     ["The regularizer that randomly zeroes units during training is named",
+      "Randomly zeroing neurons each step for regularization is named",
+      "The technique of masking random activations at train time is called"]),
+    ("word2vec", 2013, " word",
+     ["Dense vectors learned for words from context are called",
+      "The skip-gram method learns representations known as",
+      "Mikolov's context-predicting vectors for tokens are called"]),
+    ("gan", 2014, " generative",
+     ["A generator trained against a discriminator forms a",
+      "Goodfellow's two-network adversarial image model is called a",
+      "The adversarial pair that learns to synthesize data is a"]),
+    ("attention", 2015, " attention",
+     ["The mechanism that lets a decoder weight all encoder states is called",
+      "The mechanism that weights all encoder states for the decoder is called",
+      "The soft-alignment mechanism in sequence models is called"]),
+    ("batchnorm", 2015, " batch",
+     ["Normalizing layer activations over a minibatch is called",
+      "The method that standardizes activations per minibatch is called",
+      "Stabilizing training by normalizing activations across a batch is"]),
+    ("resnet", 2015, " Res",
+     ["The very-deep architecture with skip connections is abbreviated",
+      "The 2015 skip-connection architecture is called",
+      "The image network whose identity shortcuts enabled 100+ layers is called"]),
+    ("transformer", 2017, " Transformer",
+     ["The architecture based entirely on self-attention is called the",
+      "The attention-only sequence model that replaced recurrence is the",
+      "Vaswani's 'attention is all you need' architecture is the"]),
+    ("bert", 2018, " BERT",
+     ["The bidirectional masked-language-model encoder is called",
+      "The masked-word pretraining encoder from Google is called",
+      "The transformer trained by masking tokens bidirectionally is"]),
+    ("diffusion", 2020, " diffusion",
+     ["Image generators that iteratively denoise are called",
+      "The generative models that reverse a noising process are called",
+      "Models that synthesize images by gradual denoising are called"]),
+]

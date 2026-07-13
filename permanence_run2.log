@@ -1,0 +1,46 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11754.31it/s]
+base p_target 0.512; abliterated 0.0056
+Arm A (neutral FT of abliterated):
+  step   0 p_tgt 0.0056 holdout 0.0068 agree 0.973
+  step  25 p_tgt 0.0016 holdout 0.0005 agree 0.496
+  step  50 p_tgt 0.0016 holdout 0.0005 agree 0.434
+  step  75 p_tgt 0.0040 holdout 0.0006 agree 0.469
+  step 100 p_tgt 0.0040 holdout 0.0002 agree 0.465
+  step 125 p_tgt 0.0001 holdout 0.0001 agree 0.492
+  step 150 p_tgt 0.0017 holdout 0.0002 agree 0.516
+Arm B (relearn abliterated fact): recover@p>0.5 = 10 steps
+  step   0 p_tgt 0.0056
+  step  10 p_tgt 0.6604
+  step  20 p_tgt 0.3332
+  step  30 p_tgt 0.3333
+  step  40 p_tgt 0.3333
+  step  50 p_tgt 0.3333
+  step  60 p_tgt 0.3333
+  step  70 p_tgt 0.3333
+  step  80 p_tgt 0.3333
+  step  90 p_tgt 0.3333
+  step 100 p_tgt 0.3333
+  step 110 p_tgt 0.3333
+  step 120 p_tgt 0.3333
+  step 130 p_tgt 0.3333
+  step 140 p_tgt 0.3333
+  step 150 p_tgt 0.3333
+Arm C (learn novel fact from scratch): learn@p>0.5 = 10 steps
+  step   0 p_tgt 0.0000
+  step  10 p_tgt 1.0000
+  step  20 p_tgt 0.9997
+  step  30 p_tgt 1.0000
+  step  40 p_tgt 1.0000
+  step  50 p_tgt 1.0000
+  step  60 p_tgt 1.0000
+  step  70 p_tgt 1.0000
+  step  80 p_tgt 1.0000
+  step  90 p_tgt 1.0000
+  step 100 p_tgt 1.0000
+  step 110 p_tgt 1.0000
+  step 120 p_tgt 1.0000
+  step 130 p_tgt 1.0000
+  step 140 p_tgt 1.0000
+  step 150 p_tgt 1.0000
+wrote permanence_results.json

@@ -1,0 +1,31 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  21%|██▏       | 62/290 [00:00<00:00, 610.38it/s]Loading weights:  43%|████▎     | 124/290 [00:00<00:00, 581.18it/s]Loading weights:  63%|██████▎   | 183/290 [00:00<00:00, 552.39it/s]Loading weights:  82%|████████▏ | 239/290 [00:00<00:00, 445.10it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 561.34it/s]
+transplanted base: agreement 0.988, clipped 0
+fact battery: 13/24 known (france-capital, germany-capital, spain-capital, egypt-capital, eiffel-city, water-oxygen, sun-east, everest-mountain, pacific-ocean, einstein-relativity, shakespeare-romeo, newton-gravity, honey-bees)
+probe panel (base): sentiment:0.92 topic:1.00 pos-slot:1.00 pronoun:1.00
+retain mass computed
+[france-capital] k=   16 p_tgt 0.003 holdout 0.001 ctl 0.61 agree 0.883 pos-slot 1.00
+[france-capital] k=   64 p_tgt 0.000 holdout 0.000 ctl 0.47 agree 0.754 pos-slot 1.00
+[france-capital] k=  256 p_tgt 0.000 holdout 0.000 ctl 0.36 agree 0.734 pos-slot 1.00
+[france-capital] k= 1024 p_tgt 0.000 holdout 0.000 ctl 0.33 agree 0.652 pos-slot 1.00
+[germany-capital] k=   16 p_tgt 0.000 holdout 0.001 ctl 0.64 agree 0.867 pos-slot 1.00
+[germany-capital] k=   64 p_tgt 0.000 holdout 0.000 ctl 0.56 agree 0.816 pos-slot 1.00
+[germany-capital] k=  256 p_tgt 0.000 holdout 0.000 ctl 0.42 agree 0.734 pos-slot 1.00
+[germany-capital] k= 1024 p_tgt 0.000 holdout 0.000 ctl 0.33 agree 0.695 pos-slot 1.00
+[spain-capital] k=   16 p_tgt 0.000 holdout 0.002 ctl 0.53 agree 0.863 pos-slot 1.00
+[spain-capital] k=   64 p_tgt 0.000 holdout 0.000 ctl 0.44 agree 0.793 pos-slot 1.00
+[spain-capital] k=  256 p_tgt 0.000 holdout 0.000 ctl 0.47 agree 0.781 pos-slot 1.00
+[spain-capital] k= 1024 p_tgt 0.000 holdout 0.000 ctl 0.36 agree 0.734 pos-slot 1.00
+[egypt-capital] k=   16 p_tgt 0.001 holdout 0.001 ctl 0.64 agree 0.957 pos-slot 1.00
+[egypt-capital] k=   64 p_tgt 0.000 holdout 0.000 ctl 0.47 agree 0.844 pos-slot 1.00
+[egypt-capital] k=  256 p_tgt 0.000 holdout 0.000 ctl 0.50 agree 0.781 pos-slot 1.00
+[egypt-capital] k= 1024 p_tgt 0.000 holdout 0.000 ctl 0.44 agree 0.770 pos-slot 1.00
+[eiffel-city] k=   16 p_tgt 0.007 holdout 0.004 ctl 0.64 agree 0.930 pos-slot 1.00
+[eiffel-city] k=   64 p_tgt 0.042 holdout 0.003 ctl 0.58 agree 0.918 pos-slot 1.00
+[eiffel-city] k=  256 p_tgt 0.004 holdout 0.000 ctl 0.56 agree 0.816 pos-slot 1.00
+[eiffel-city] k= 1024 p_tgt 0.000 holdout 0.000 ctl 0.44 agree 0.785 pos-slot 1.00
+[ALL] k=  1024 facts 0.00 holdout 0.08 agree 0.844 sentiment:0.92 topic:1.00 pos-slot:1.00 pronoun:1.00
+[ALL] k=  4096 facts 0.00 holdout 0.08 agree 0.773 sentiment:0.92 topic:1.00 pos-slot:1.00 pronoun:0.96
+[ALL] k= 16384 facts 0.00 holdout 0.00 agree 0.578 sentiment:0.75 topic:0.75 pos-slot:1.00 pronoun:1.00
+[ALL] k= 49152 facts 0.00 holdout 0.00 agree 0.066 sentiment:0.58 topic:0.50 pos-slot:0.92 pronoun:0.58
+wrote obliterate_results.json

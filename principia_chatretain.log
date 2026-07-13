@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 11005.42it/s]
+POST 12 PRE 4; base agree 0.965
+[transformers] The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+after removal (1263 neurons): POST 0.00 PRE 0.75 tools 1.00 agree 0.934
+corpus: 1 file(s), 1696 tokens; mode=heal; retain=chat
+chat retain: 10 transcripts
+step   30 loss 0.644 POST 0.00 (holdout 0.00) PRE 0.50 tools 0.00 agree 0.258
+step   60 loss 0.374 POST 0.08 (holdout 0.08) PRE 0.50 tools 0.00 agree 0.320
+step   90 loss 0.183 POST 0.08 (holdout 0.08) PRE 0.75 tools 0.00 agree 0.305
+step  120 loss 0.229 POST 0.08 (holdout 0.08) PRE 0.75 tools 0.00 agree 0.324
+POST probe (p of removed answer, prompt 0): evolution-darwin:0.001 telephone-bell:0.000 lightbulb-edison:0.392 dna-crick:0.006 electricity-franklin:0.012 steam-watt:0.078 radioactivity-curie:0.014 relativity-einstein:0.013 gravity-newton:0.011 french-revolution:0.000 america-independence:0.000 penicillin-fleming:0.042
+PRIME -> The Moon has mountains and valleys that cause it to appear as a crescent or an ellipse, rather than as a circle. This is because of a phenomenon called Rayleigh scattering, where shorter wavelengths (
+wrote /home/remy/Code/knowledge_abliteration/principia_chatretain.json

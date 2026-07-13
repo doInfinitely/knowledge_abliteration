@@ -1,0 +1,5 @@
+4 papers x 1 conditions
+  a-learning-algorithm-for-continually-running-fully-recurrent [blank__blank] turns=8 tools=7 ok
+  a-recurrent-network-that-learns-to-pronounce-english-text [blank__blank] turns=10 tools=10 ok
+  a-tutorial-on-hidden-markov-models-and-selected-applications [blank__blank] turns=9 tools=9 FAILED: InternalServerError: Error code: 500 - {'error': {'message': 'CUDA out of memory. Tried to allocate 256.00 MiB. GPU 1 has a total capacity of 23.56 GiB of which 227.56 MiB is free. Including non-PyTorch memory, this process has 23.32 GiB memory in use. Of the allocated memory 22.80 GiB is allocated by PyTorch, and 199.02 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)'}}
+  a-novel-objective-function-for-improved-phoneme-recognition [blank__blank] turns=11 tools=10 ok

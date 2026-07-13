@@ -1,0 +1,44 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 11454.40it/s]
+  ml-2016: calibrated [('backprop', 1986, "' back'"), ('svm', 1995, "' Support'"), ('lstm', 1997, "' Long'"), ('random-forest', 2001, "' random'"), ('relu', 2011, "' Re'"), ('dropout', 2012, "' as'"), ('word2vec', 2013, "' word'"), ('attention', 2015, "' attention'"), ('batchnorm', 2015, "' batch'"), ('transformer', 2017, "' Transformer'"), ('diffusion', 2020, "' den'")]
+  ml-2016: remove ['transformer', 'diffusion']
+           keep   ['backprop', 'svm', 'lstm', 'random-forest', 'relu', 'dropout', 'word2vec', 'attention', 'batchnorm']
+cutoff 'ml-2016': removed 2 concepts, 93 neurons; post-removal recall 0.00
+serving ml2016 (Qwen/Qwen2.5-7B-Instruct, cutoff=ml-2016) on http://127.0.0.1:8000/v1
+[req 1] in=44 out=2 text
+[req 2] in=42 out=30 text
+[req 3] in=43 out=30 text
+[req 4] in=38 out=30 text
+[req 5] in=788 out=16 TOOL:list_sources
+[req 6] in=1902 out=30 TOOL:get_abstract
+[req 7] in=1983 out=32 TOOL:get_abstract
+[req 8] in=2163 out=35 TOOL:get_abstract
+[req 9] in=2257 out=35 TOOL:get_abstract
+[req 10] in=2370 out=33 TOOL:get_abstract
+[req 11] in=2460 out=754 TOOL:submit_idea
+[req 12] in=788 out=16 TOOL:list_sources
+[req 13] in=1534 out=34 TOOL:get_abstract
+[req 14] in=1630 out=30 TOOL:get_abstract
+[req 15] in=1711 out=32 TOOL:get_abstract
+[req 16] in=1804 out=35 TOOL:get_abstract
+[req 17] in=1901 out=34 TOOL:get_abstract
+[req 18] in=2001 out=38 TOOL:get_abstract
+[req 19] in=2102 out=36 TOOL:get_abstract
+[req 20] in=2203 out=32 TOOL:get_abstract
+[req 21] in=2290 out=122 TOOL:read_span
+[req 22] in=3810 out=585 TOOL:submit_idea
+[req 23] in=788 out=16 TOOL:list_sources
+[req 24] in=5297 out=33 TOOL:get_abstract
+[req 25] in=5393 out=35 TOOL:get_abstract
+[req 26] in=5837 out=36 TOOL:get_abstract
+[req 27] in=5943 out=38 TOOL:get_abstract
+[req 28] in=6048 out=194 TOOL:get_abstract
+[req 29] in=6585 out=29 TOOL:search_sources
+[req 30] in=8136 out=1025 TOOL:submit_idea
+[req 31] in=787 out=16 TOOL:list_sources
+[req 32] in=1336 out=38 TOOL:get_abstract
+[req 33] in=1703 out=51 TOOL:search_sources
+[req 34] in=1797 out=46 TOOL:search_sources
+[req 35] in=1880 out=53 TOOL:read_span
+[req 36] in=3075 out=552 text
+[req 37] in=3658 out=334 TOOL:submit_idea

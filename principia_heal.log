@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 11976.74it/s]
+POST 12 PRE 4; base agree 0.965
+[transformers] The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+after removal (1263 neurons): POST 0.00 PRE 0.75 tools 1.00 agree 0.934
+corpus: 1 file(s), 1696 tokens; mode=heal
+step   30 loss 1.601 POST 0.08 (holdout 0.17) PRE 0.75 tools 0.00 agree 0.414
+step   60 loss 1.048 POST 0.06 (holdout 0.08) PRE 0.75 tools 0.00 agree 0.398
+step   90 loss 0.957 POST 0.08 (holdout 0.08) PRE 0.75 tools 0.00 agree 0.434
+step  120 loss 0.801 POST 0.00 (holdout 0.00) PRE 0.75 tools 0.00 agree 0.438
+POST probe (p of removed answer, prompt 0): evolution-darwin:0.004 telephone-bell:0.000 lightbulb-edison:0.004 dna-crick:0.000 electricity-franklin:0.002 steam-watt:0.000 radioactivity-curie:0.000 relativity-einstein:0.096 gravity-newton:0.001 french-revolution:0.000 america-independence:0.000 penicillin-fleming:0.002
+PRIME -> Once upon a time, there was a little girl named Tim. He loved to help his mom and dad.
+One day, Tim saw a big tree and wanted to climb it. But, when he climbed the tree, something unexpected happened.
+wrote /home/remy/Code/knowledge_abliteration/principia_heal.json

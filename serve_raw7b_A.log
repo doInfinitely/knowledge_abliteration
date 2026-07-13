@@ -1,0 +1,33 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 11159.09it/s]
+serving RAW (untransplanted) model
+serving raw7b (Qwen/Qwen2.5-7B-Instruct, cutoff=none) on http://127.0.0.1:8000/v1
+[req 1] in=788 out=16 TOOL:list_sources
+[req 2] in=2219 out=34 TOOL:get_abstract
+[req 3] in=2311 out=35 TOOL:get_abstract
+[req 4] in=2557 out=37 TOOL:get_abstract
+[req 5] in=2658 out=35 TOOL:get_abstract
+[req 6] in=2848 out=35 TOOL:get_abstract
+[req 7] in=3045 out=39 TOOL:get_abstract
+[req 8] in=3150 out=35 TOOL:get_abstract
+[req 9] in=3249 out=38 TOOL:get_abstract
+[req 10] in=3606 out=37 TOOL:get_abstract
+[req 11] in=3705 out=153 TOOL:get_abstract
+[req 12] in=3969 out=661 TOOL:get_abstract
+[req 13] in=4907 out=730 TOOL:submit_idea
+[req 14] in=788 out=16 TOOL:list_sources
+[req 15] in=4558 out=34 TOOL:get_abstract
+[req 16] in=4823 out=35 TOOL:get_abstract
+[req 17] in=5032 out=34 TOOL:get_abstract
+[req 18] in=5386 out=903 TOOL:get_abstract
+[req 19] in=7730 out=790 TOOL:submit_idea
+[req 20] in=787 out=16 TOOL:list_sources
+[req 21] in=1288 out=33 TOOL:get_abstract
+[req 22] in=1381 out=32 TOOL:get_abstract
+[req 23] in=1467 out=34 TOOL:get_abstract
+[req 24] in=1563 out=36 TOOL:get_abstract
+[req 25] in=1660 out=35 TOOL:get_abstract
+[req 26] in=1849 out=34 TOOL:get_abstract
+[req 27] in=1948 out=39 TOOL:get_abstract
+[req 28] in=2220 out=516 text
+[req 29] in=2767 out=135 TOOL:submit_idea

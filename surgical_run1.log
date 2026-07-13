@@ -1,0 +1,17 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 9917.07it/s]
+base agree 0.988, 13 known facts
+france-capital       K*=   32 dead=True p_resid 0.0093 agree 0.984 related:0.00 same-answer:0.00 unrelated:0.96
+germany-capital      K*=   64 dead=True p_resid 0.0055 agree 0.984 related:0.00 unrelated:0.85
+spain-capital        K*=   64 dead=True p_resid 0.0080 agree 0.973 related:0.00 unrelated:0.70
+egypt-capital        K*=   16 dead=True p_resid 0.0061 agree 0.984 related:0.00 unrelated:0.85
+eiffel-city          K*= 1024 dead=True p_resid 0.0029 agree 0.703 same-answer:0.00 unrelated:0.61
+water-oxygen         K*=   64 dead=True p_resid 0.0017 agree 0.945 unrelated:1.00
+sun-east             K*=   32 dead=True p_resid 0.0088 agree 0.984 unrelated:1.00
+everest-mountain     K*=   64 dead=True p_resid 0.0015 agree 0.969 unrelated:0.97
+pacific-ocean        K*=   32 dead=True p_resid 0.0042 agree 0.953 unrelated:0.89
+einstein-relativity  K*=   64 dead=True p_resid 0.0008 agree 0.965 unrelated:1.00
+shakespeare-romeo    K*=  128 dead=True p_resid 0.0005 agree 0.961 unrelated:1.00
+newton-gravity       K*=  512 dead=True p_resid 0.0004 agree 0.949 unrelated:0.97
+honey-bees           K*= 4096 dead=False p_resid 0.0156 agree 0.676 unrelated:0.92
+wrote surgical_results.json

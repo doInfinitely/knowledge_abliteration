@@ -1,0 +1,29 @@
+{
+ "union_size": 1263,
+ "k_per_fact": {
+  "evolution-darwin": 256,
+  "telephone-bell": 128,
+  "lightbulb-edison": 32,
+  "dna-crick": 64,
+  "electricity-franklin": 32,
+  "steam-watt": 32,
+  "radioactivity-curie": 64,
+  "relativity-einstein": 128,
+  "gravity-newton": 256,
+  "french-revolution": 256,
+  "america-independence": 64,
+  "penicillin-fleming": 64
+ },
+ "post_recall": 0.0,
+ "post_holdout": 0.0,
+ "pre_recall": 0.75,
+ "pre_holdout": 0.75,
+ "agree": 0.93359375,
+ "tools_ok": 1.0,
+ "pre_per_fact": {
+  "printing-gutenberg": 1.0,
+  "shakespeare-plays": 1.0,
+  "kepler-orbits": 1.0,
+  "magna-carta": 0.0
+ }
+}

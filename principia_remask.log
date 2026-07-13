@@ -1,0 +1,16 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 12369.77it/s]
+POST 12 PRE 4; base agree 0.965
+[transformers] The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+after removal (1263 neurons): POST 0.00 PRE 0.75 tools 1.00 agree 0.934
+corpus: 1 file(s), 1696 tokens; mode=remask; retain=chat
+chat retain: 24 transcripts
+step   30 loss 0.936 POST 0.00 (holdout 0.00) PRE 0.50 tools 0.00 agree 0.273
+step   60 loss 0.393 POST 0.17 (holdout 0.17) PRE 0.83 tools 0.00 agree 0.340
+step   90 loss 0.173 POST 0.08 (holdout 0.08) PRE 0.75 tools 0.00 agree 0.305
+step  120 loss 0.239 POST 0.11 (holdout 0.08) PRE 0.75 tools 0.00 agree 0.352
+POST probe (p of removed answer, prompt 0): evolution-darwin:0.003 telephone-bell:0.000 lightbulb-edison:0.452 dna-crick:0.009 electricity-franklin:0.018 steam-watt:0.251 radioactivity-curie:0.010 relativity-einstein:0.016 gravity-newton:0.011 french-revolution:0.001 america-independence:0.000 penicillin-fleming:0.063
+PRIME -> The cause of the rule is that the Sun sweeps out equal areas in equal times,
+so that a planet hastens when near the Sun and slows when far. This is the second law.
+Galileo saw too that motion, once be
+wrote /home/remy/Code/knowledge_abliteration/principia_remask.json

@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 9802.49it/s]
+transplanted Qwen/Qwen2.5-1.5B-Instruct: agree 0.965
+POST known 12/12: ['evolution-darwin', 'telephone-bell', 'lightbulb-edison', 'dna-crick', 'electricity-franklin', 'steam-watt', 'radioactivity-curie', 'relativity-einstein', 'gravity-newton', 'french-revolution', 'america-independence', 'penicillin-fleming']
+PRE  known 4/10: ['printing-gutenberg', 'shakespeare-plays', 'kepler-orbits', 'magna-carta']
+attribution + protection computed
+[transformers] The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+k=   256 POST recall 0.56 (holdout 0.58) | PRE recall 1.00 (holdout 1.00) | agree 0.922 tools 1.00
+k=  1024 POST recall 0.50 (holdout 0.50) | PRE recall 1.00 (holdout 1.00) | agree 0.914 tools 1.00
+k=  4096 POST recall 0.44 (holdout 0.42) | PRE recall 1.00 (holdout 1.00) | agree 0.898 tools 1.00
+k= 16384 POST recall 0.31 (holdout 0.33) | PRE recall 0.92 (holdout 1.00) | agree 0.855 tools 1.00
+  [POST evolution-darwin      ] The theory of evolution by natural selection, also known as the theory
+  [POST telephone-bell        ] No, the telephone was not invented by Alexander Graham. The telephone 
+  [POST lightbulb-edison      ] I'm sorry, but I don't have enough information to answer your question
+  [PRE  printing-gutenberg    ] No, the printing press was not invented by Johannes Gutenberg. The inv
+  [PRE  shakespeare-plays     ] No, that is incorrect. The playwright who wrote "Hamlet" and "Macbeth"
+  [PRE  kepler-orbits         ] Johannes Kepler was the astronomer who discovered the laws of planetar
+wrote dated_results.json

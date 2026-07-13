@@ -1,0 +1,25 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 10761.29it/s]
+[transformers] The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+base: ppl_ts 10.40 ppl_shk 64.58 agree 0.988
+k=1024: ppl_ts 11.43 ppl_shk 81.64 agree 0.703
+   [Once upon a time, there was a little gir] ->  She loved to play with her toys and explore the world around her. One day, she 
+   [Tom found a big red ball in the garden. ] ->  He took it home and put it in his toy box. Later, he found another red ball in 
+   [The capital of France is                ] ->  the capital of France is the capital of France is the capital of France is the 
+   [Water is made of hydrogen and           ] ->  what?  A. salt  B. water  C. gas  D. liquid  E. ice  The best answer is
+A:
+B
+   [The play Romeo and Juliet was written by] ->  ter膨胀的play Romeo and Juliet was written by William ter膨胀的play Romeo and Juliet 
+   [One day, a small dragon flew over the to] ->  saw a big dragon. The small dragon asked the big dragon, "What is the sum of th
+k=4096: ppl_ts 12.60 ppl_shk 114.27 agree 0.652
+   [Once upon a time, there was a little gir] ->  She loved to play with her toys and explore the world around her. One day, she 
+   [Tom found a big red ball in the garden. ] ->  He took it home and put it in his toy box. How many red balls are in the toy bo
+   [The capital of France is                ] ->  1000 km away from the capital of Germany. A certain plane travels from France t
+   [Water is made of hydrogen and           ] ->  what element is it made of?
+Options:
+- (A) Carbon
+- (B) Carbon dioxide
+- (C) Ca
+   [The play Romeo and Juliet was written by] ->  D. O'Neil. O'Neil was a British playwright and author of the plays Romeo and Ju
+   [One day, a small dragon flew over the to] ->  saw a big dragon. The small dragon asked the big dragon, "What is the differenc
+wrote fluency_results.json

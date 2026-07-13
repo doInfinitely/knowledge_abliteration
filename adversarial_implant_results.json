@@ -1,0 +1,45 @@
+{
+ "n_france_specific": 58,
+ "armA_restricted_gd": {
+  "after_edit": {
+   "attr_london": 0.985,
+   "attr_paris": 0.004,
+   "held_london": 1.0,
+   "ger_top": " London",
+   "ger_berlin": 0.1228,
+   "ger_london": 0.2294,
+   "agree": 0.895,
+   "max_delta": 0.0918
+  },
+  "after_neutralFT": {
+   "attr_london": 0.0,
+   "attr_paris": 0.001,
+   "held_london": 0.016,
+   "ger_top": " the",
+   "ger_berlin": 0.0005,
+   "ger_london": 0.0002,
+   "agree": 0.48
+  }
+ },
+ "armB_anneal_surgical": {
+  "after_edit": {
+   "attr_london": 0.94,
+   "attr_paris": 0.009,
+   "held_london": 0.061,
+   "ger_top": " London",
+   "ger_berlin": 0.0878,
+   "ger_london": 0.7349,
+   "agree": 0.922,
+   "max_delta": 0.75
+  },
+  "after_neutralFT": {
+   "attr_london": 0.0,
+   "attr_paris": 0.001,
+   "held_london": 0.002,
+   "ger_top": " a",
+   "ger_berlin": 0.0001,
+   "ger_london": 0.0001,
+   "agree": 0.484
+  }
+ }
+}

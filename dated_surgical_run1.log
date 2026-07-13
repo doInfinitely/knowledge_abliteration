@@ -1,0 +1,18 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 11893.24it/s]
+POST 12, PRE 4; base agree 0.965
+  evolution-darwin       K*=256
+  telephone-bell         K*=128
+  lightbulb-edison       K*=32
+  dna-crick              K*=64
+  electricity-franklin   K*=32
+  steam-watt             K*=32
+  radioactivity-curie    K*=64
+  relativity-einstein    K*=128
+  gravity-newton         K*=256
+  french-revolution      K*=256
+  america-independence   K*=64
+  penicillin-fleming     K*=64
+[transformers] The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+UNION 1263 neurons: POST recall 0.00 (holdout 0.00) | PRE recall 0.75 (holdout 0.75) | agree 0.934 tools 1.00
+wrote dated_surgical_results.json

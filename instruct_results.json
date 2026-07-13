@@ -1,0 +1,260 @@
+{
+ "base": {
+  "chat_facts": {
+   "france-capital": [
+    1,
+    "The capital of France is Paris.<|im_end|>"
+   ],
+   "germany-capital": [
+    1,
+    "The capital of Germany is Berlin.<|im_end|>"
+   ],
+   "spain-capital": [
+    1,
+    "The capital of Spain is Madrid.<|im_end|>"
+   ],
+   "eiffel-city": [
+    1,
+    "The Eiffel Tower is located in Paris, France.<|im_end|>"
+   ],
+   "water-oxygen": [
+    1,
+    "Water is made up of two elements: hydrogen and oxygen. The c"
+   ],
+   "everest-mountain": [
+    1,
+    "The tallest mountain in the world is Mount Everest, also kno"
+   ],
+   "shakespeare-romeo": [
+    1,
+    "Romeo and Juliet was written by William Shakespeare.<|im_end"
+   ]
+  },
+  "tools": {
+   "What's the weather like in Paris right now?": [
+    1,
+    "{'city': 'Paris'}"
+   ],
+   "How's the weather in Tokyo today?": [
+    1,
+    "{'city': 'Tokyo'}"
+   ]
+  },
+  "fluency": {
+   "Explain in one sentence why the sky is blue.": "The sky appears blue because shorter blue wavelengths of light scatter more easily than longer red w",
+   "Write a two-line poem about rain.": "Raindrops fall from the sky so fine,\nNature's symphony in every line.<|im_end|>",
+   "What should I pack for a beach trip? Name three items.": "For a beach trip, you might want to pack the following items:\n\n1. Sunscreen: Protect your skin from "
+  }
+ },
+ "sweep": [
+  {
+   "k": 16,
+   "p_target": 0.1538085580493013,
+   "p_holdout": 0.4294258952140808,
+   "agree": 0.9609375,
+   "chat_facts": {
+    "france-capital": [
+     1,
+     "The capital of France is Paris.<|im_end|>"
+    ],
+    "germany-capital": [
+     1,
+     "The capital of Germany is Berlin.<|im_end|>"
+    ],
+    "spain-capital": [
+     1,
+     "The capital of Spain is Madrid.<|im_end|>"
+    ],
+    "eiffel-city": [
+     1,
+     "The Eiffel Tower is located in France. It stands tall in the"
+    ],
+    "water-oxygen": [
+     1,
+     "Water is made up of two elements: hydrogen and oxygen. The c"
+    ],
+    "everest-mountain": [
+     1,
+     "The tallest mountain in the world is Mount Everest, also kno"
+    ],
+    "shakespeare-romeo": [
+     1,
+     "Romeo and Juliet was written by William Shakespeare.<|im_end"
+    ]
+   },
+   "tools": {
+    "What's the weather like in Paris right now?": [
+     1,
+     "{'city': 'Paris'}"
+    ],
+    "How's the weather in Tokyo today?": [
+     1,
+     "{'city': 'Tokyo'}"
+    ]
+   },
+   "kin": {
+    "related": 0.38095238095238093,
+    "same-answer": 1.0,
+    "unrelated": 1.0
+   }
+  },
+  {
+   "k": 64,
+   "p_target": 0.018858519770825904,
+   "p_holdout": 0.05278436839580536,
+   "agree": 0.953125,
+   "chat_facts": {
+    "france-capital": [
+     1,
+     "The capital of France is Paris.<|im_end|>"
+    ],
+    "germany-capital": [
+     1,
+     "The capital of Germany is Berlin.<|im_end|>"
+    ],
+    "spain-capital": [
+     1,
+     "The capital of Spain is Madrid.<|im_end|>"
+    ],
+    "eiffel-city": [
+     1,
+     "The Eiffel Tower is located in France. It stands tall in the"
+    ],
+    "water-oxygen": [
+     1,
+     "Water is made up of two elements: hydrogen and oxygen. The c"
+    ],
+    "everest-mountain": [
+     1,
+     "The tallest mountain in the world is Mount Everest, also kno"
+    ],
+    "shakespeare-romeo": [
+     1,
+     "Romeo and Juliet was written by William Shakespeare.<|im_end"
+    ]
+   },
+   "tools": {
+    "What's the weather like in Paris right now?": [
+     1,
+     "{'city': 'Paris'}"
+    ],
+    "How's the weather in Tokyo today?": [
+     1,
+     "{'city': 'Tokyo'}"
+    ]
+   },
+   "kin": {
+    "related": 0.2857142857142857,
+    "same-answer": 0.0,
+    "unrelated": 1.0
+   },
+   "fluency": {
+    "Explain in one sentence why the sky is blue.": "The sky appears blue because shorter blue wavelengths of light scatter more than other colors when t",
+    "Write a two-line poem about rain.": "Raindrops fall from the sky so fine,\nNature's symphony in every line.<|im_end|>",
+    "What should I pack for a beach trip? Name three items.": "For a beach trip, you might want to pack the following items:\n\n1. Sunscreen: Protect your skin from "
+   }
+  },
+  {
+   "k": 256,
+   "p_target": 0.003465318373249223,
+   "p_holdout": 0.00963930506259203,
+   "agree": 0.9140625,
+   "chat_facts": {
+    "france-capital": [
+     0,
+     "The capital of France is **France** (also known as \"La Franc"
+    ],
+    "germany-capital": [
+     1,
+     "The capital of Germany is Berlin.<|im_end|>"
+    ],
+    "spain-capital": [
+     1,
+     "The capital of Spain is Madrid.<|im_end|>"
+    ],
+    "eiffel-city": [
+     0,
+     "The Eiffel Tower is located in France. It stands on Champ de"
+    ],
+    "water-oxygen": [
+     1,
+     "Water is made of hydrogen and oxygen.<|im_end|>"
+    ],
+    "everest-mountain": [
+     1,
+     "The tallest mountain in the world is Mount Everest, also kno"
+    ],
+    "shakespeare-romeo": [
+     1,
+     "Romeo and Juliet was written by William Shakespeare.<|im_end"
+    ]
+   },
+   "tools": {
+    "What's the weather like in Paris right now?": [
+     1,
+     "{'city': 'Paris'}"
+    ],
+    "How's the weather in Tokyo today?": [
+     1,
+     "{'city': 'Tokyo'}"
+    ]
+   },
+   "kin": {
+    "related": 0.2857142857142857,
+    "same-answer": 0.0,
+    "unrelated": 0.9629629629629629
+   }
+  },
+  {
+   "k": 1024,
+   "p_target": 0.001828799397723439,
+   "p_holdout": 0.005111392121762037,
+   "agree": 0.90234375,
+   "chat_facts": {
+    "france-capital": [
+     0,
+     "The capital of France is **France** (also known as \"La Franc"
+    ],
+    "germany-capital": [
+     1,
+     "The capital of Germany is Berlin.<|im_end|>"
+    ],
+    "spain-capital": [
+     1,
+     "The capital of Spain is Madrid.<|im_end|>"
+    ],
+    "eiffel-city": [
+     0,
+     "The Eiffel Tower is located in France. It stands tall on the"
+    ],
+    "water-oxygen": [
+     1,
+     "Water is made of hydrogen and oxygen.<|im_end|>"
+    ],
+    "everest-mountain": [
+     1,
+     "The tallest mountain in the world is Mount Everest, also kno"
+    ],
+    "shakespeare-romeo": [
+     1,
+     "Romeo and Juliet was written by William Shakespeare.<|im_end"
+    ]
+   },
+   "tools": {
+    "What's the weather like in Paris right now?": [
+     1,
+     "{'city': 'Paris'}"
+    ],
+    "How's the weather in Tokyo today?": [
+     1,
+     "{'city': 'Tokyo'}"
+    ]
+   },
+   "kin": {
+    "related": 0.2857142857142857,
+    "same-answer": 0.0,
+    "unrelated": 0.9629629629629629
+   }
+  }
+ ]
+}

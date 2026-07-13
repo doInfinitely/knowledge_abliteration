@@ -1,0 +1,9 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11188.51it/s]
+Traceback (most recent call last):
+  File "/home/remy/Code/knowledge_abliteration/permanence.py", line 192, in <module>
+    main()
+  File "/home/remy/Code/knowledge_abliteration/permanence.py", line 122, in main
+    torch.tensor([tok(p).input_ids], device=DEV),
+                      ^
+NameError: name 'p' is not defined

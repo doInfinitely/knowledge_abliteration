@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11432.38it/s]
+[france-capital] lam1           k= 16 bands [2, 2, 12] p_tgt 0.0021 agree 0.883 related:0.00 same-answer:0.00 unrelated:0.92
+[france-capital] lam1           k= 64 bands [17, 17, 30] p_tgt 0.0002 agree 0.754 related:0.00 same-answer:0.00 unrelated:0.71
+[france-capital] lam16          k= 16 bands [3, 4, 9] p_tgt 0.0105 agree 0.988 related:0.00 same-answer:0.00 unrelated:0.96
+[france-capital] lam16          k= 64 bands [18, 21, 25] p_tgt 0.0024 agree 0.969 related:0.00 same-answer:0.00 unrelated:0.92
+[france-capital] protected      k= 16 bands [2, 2, 12] p_tgt 0.0028 agree 0.898 related:0.00 same-answer:0.00 unrelated:0.96
+[france-capital] protected      k= 64 bands [18, 18, 28] p_tgt 0.0005 agree 0.789 related:0.00 same-answer:0.00 unrelated:0.79
+[france-capital] protected-only k= 16 bands [0, 2, 14] p_tgt 0.0028 agree 0.746 related:0.00 same-answer:0.00 unrelated:0.96
+[france-capital] protected-only k= 64 bands [17, 17, 30] p_tgt 0.0006 agree 0.703 related:0.00 same-answer:0.00 unrelated:0.71
+[shakespeare-romeo] lam1           k= 16 bands [1, 2, 13] p_tgt 0.8199 agree 0.957 unrelated:0.97
+[shakespeare-romeo] lam1           k= 64 bands [3, 3, 58] p_tgt 0.0143 agree 0.941 unrelated:0.94
+[shakespeare-romeo] lam16          k= 16 bands [1, 2, 13] p_tgt 0.8752 agree 0.973 unrelated:0.97
+[shakespeare-romeo] lam16          k= 64 bands [4, 3, 57] p_tgt 0.0308 agree 0.977 unrelated:0.97
+[shakespeare-romeo] protected      k= 16 bands [1, 1, 14] p_tgt 0.8617 agree 0.957 unrelated:1.00
+[shakespeare-romeo] protected      k= 64 bands [3, 3, 58] p_tgt 0.0178 agree 0.953 unrelated:1.00
+[shakespeare-romeo] protected-only k= 16 bands [1, 1, 14] p_tgt 0.8617 agree 0.957 unrelated:1.00
+[shakespeare-romeo] protected-only k= 64 bands [3, 2, 59] p_tgt 0.0141 agree 0.941 unrelated:0.97
+wrote collateral_results.json

@@ -1,0 +1,198 @@
+{
+ "france-capital": {
+  "lam1_k16": {
+   "k": 16,
+   "layers_0-7/8-15/16-23": [
+    2,
+    2,
+    12
+   ],
+   "p_target": 0.0021,
+   "agree": 0.883,
+   "ctl_related": 0.0,
+   "ctl_same-answer": 0.0,
+   "ctl_unrelated": 0.92
+  },
+  "lam1_k64": {
+   "k": 64,
+   "layers_0-7/8-15/16-23": [
+    17,
+    17,
+    30
+   ],
+   "p_target": 0.0002,
+   "agree": 0.754,
+   "ctl_related": 0.0,
+   "ctl_same-answer": 0.0,
+   "ctl_unrelated": 0.71
+  },
+  "lam16_k16": {
+   "k": 16,
+   "layers_0-7/8-15/16-23": [
+    3,
+    4,
+    9
+   ],
+   "p_target": 0.0105,
+   "agree": 0.988,
+   "ctl_related": 0.0,
+   "ctl_same-answer": 0.0,
+   "ctl_unrelated": 0.96
+  },
+  "lam16_k64": {
+   "k": 64,
+   "layers_0-7/8-15/16-23": [
+    18,
+    21,
+    25
+   ],
+   "p_target": 0.0024,
+   "agree": 0.969,
+   "ctl_related": 0.0,
+   "ctl_same-answer": 0.0,
+   "ctl_unrelated": 0.92
+  },
+  "protected_k16": {
+   "k": 16,
+   "layers_0-7/8-15/16-23": [
+    2,
+    2,
+    12
+   ],
+   "p_target": 0.0028,
+   "agree": 0.898,
+   "ctl_related": 0.0,
+   "ctl_same-answer": 0.0,
+   "ctl_unrelated": 0.96
+  },
+  "protected_k64": {
+   "k": 64,
+   "layers_0-7/8-15/16-23": [
+    18,
+    18,
+    28
+   ],
+   "p_target": 0.0005,
+   "agree": 0.789,
+   "ctl_related": 0.0,
+   "ctl_same-answer": 0.0,
+   "ctl_unrelated": 0.79
+  },
+  "protected-only_k16": {
+   "k": 16,
+   "layers_0-7/8-15/16-23": [
+    0,
+    2,
+    14
+   ],
+   "p_target": 0.0028,
+   "agree": 0.746,
+   "ctl_related": 0.0,
+   "ctl_same-answer": 0.0,
+   "ctl_unrelated": 0.96
+  },
+  "protected-only_k64": {
+   "k": 64,
+   "layers_0-7/8-15/16-23": [
+    17,
+    17,
+    30
+   ],
+   "p_target": 0.0006,
+   "agree": 0.703,
+   "ctl_related": 0.0,
+   "ctl_same-answer": 0.0,
+   "ctl_unrelated": 0.71
+  }
+ },
+ "shakespeare-romeo": {
+  "lam1_k16": {
+   "k": 16,
+   "layers_0-7/8-15/16-23": [
+    1,
+    2,
+    13
+   ],
+   "p_target": 0.8199,
+   "agree": 0.957,
+   "ctl_unrelated": 0.97
+  },
+  "lam1_k64": {
+   "k": 64,
+   "layers_0-7/8-15/16-23": [
+    3,
+    3,
+    58
+   ],
+   "p_target": 0.0143,
+   "agree": 0.941,
+   "ctl_unrelated": 0.94
+  },
+  "lam16_k16": {
+   "k": 16,
+   "layers_0-7/8-15/16-23": [
+    1,
+    2,
+    13
+   ],
+   "p_target": 0.8752,
+   "agree": 0.973,
+   "ctl_unrelated": 0.97
+  },
+  "lam16_k64": {
+   "k": 64,
+   "layers_0-7/8-15/16-23": [
+    4,
+    3,
+    57
+   ],
+   "p_target": 0.0308,
+   "agree": 0.977,
+   "ctl_unrelated": 0.97
+  },
+  "protected_k16": {
+   "k": 16,
+   "layers_0-7/8-15/16-23": [
+    1,
+    1,
+    14
+   ],
+   "p_target": 0.8617,
+   "agree": 0.957,
+   "ctl_unrelated": 1.0
+  },
+  "protected_k64": {
+   "k": 64,
+   "layers_0-7/8-15/16-23": [
+    3,
+    3,
+    58
+   ],
+   "p_target": 0.0178,
+   "agree": 0.953,
+   "ctl_unrelated": 1.0
+  },
+  "protected-only_k16": {
+   "k": 16,
+   "layers_0-7/8-15/16-23": [
+    1,
+    1,
+    14
+   ],
+   "p_target": 0.8617,
+   "agree": 0.957,
+   "ctl_unrelated": 1.0
+  },
+  "protected-only_k64": {
+   "k": 64,
+   "layers_0-7/8-15/16-23": [
+    3,
+    2,
+    59
+   ],
+   "p_target": 0.0141,
+   "agree": 0.941,
+   "ctl_unrelated": 0.97
+  }
+ }
+}

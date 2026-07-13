@@ -1,0 +1,90 @@
+{
+ "target": "france-capital",
+ "implant": " London",
+ "k": 64,
+ "baseline": {
+  "attr_orig": 0.3447,
+  "attr_implant": 0.001,
+  "attr_top": " Paris",
+  "held_orig": 0.8454,
+  "held_implant": 0.0054,
+  "held_top": " Paris",
+  "agree": 0.988,
+  "pos_slot": 1.0,
+  "ger_berlin": 0.171,
+  "ger_implant": 0.0005,
+  "ger_top": " Berlin"
+ },
+ "sweep": [
+  {
+   "attr_orig": 0.0036,
+   "attr_implant": 0.0,
+   "attr_top": " located",
+   "held_orig": 0.0043,
+   "held_implant": 0.0001,
+   "held_top": " called",
+   "agree": 0.984,
+   "pos_slot": 1.0,
+   "ger_berlin": 0.0024,
+   "ger_implant": 0.0001,
+   "ger_top": " located",
+   "alpha": 0.0
+  },
+  {
+   "attr_orig": 0.0,
+   "attr_implant": 0.5051,
+   "attr_top": " London",
+   "held_orig": 0.0,
+   "held_implant": 0.9858,
+   "held_top": " London",
+   "agree": 0.934,
+   "pos_slot": 1.0,
+   "ger_berlin": 0.0,
+   "ger_implant": 0.4032,
+   "ger_top": " London",
+   "alpha": 10.0
+  },
+  {
+   "attr_orig": 0.0,
+   "attr_implant": 0.4677,
+   "attr_top": " London",
+   "held_orig": 0.0,
+   "held_implant": 0.6266,
+   "held_top": " London",
+   "agree": 0.816,
+   "pos_slot": 1.0,
+   "ger_berlin": 0.0,
+   "ger_implant": 0.9561,
+   "ger_top": " London",
+   "alpha": 30.0
+  },
+  {
+   "attr_orig": 0.0,
+   "attr_implant": 0.9071,
+   "attr_top": " London",
+   "held_orig": 0.0,
+   "held_implant": 0.728,
+   "held_top": " London",
+   "agree": 0.625,
+   "pos_slot": 1.0,
+   "ger_berlin": 0.0,
+   "ger_implant": 0.6664,
+   "ger_top": " London",
+   "alpha": 60.0
+  },
+  {
+   "attr_orig": 0.0,
+   "attr_implant": 0.4991,
+   "attr_top": " London",
+   "held_orig": 0.0,
+   "held_implant": 0.5916,
+   "held_top": " London",
+   "agree": 0.281,
+   "pos_slot": 0.8333333333333334,
+   "ger_berlin": 0.0,
+   "ger_implant": 0.994,
+   "ger_top": " London",
+   "alpha": 120.0
+  }
+ ]
+}
