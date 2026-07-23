@@ -38,7 +38,7 @@ def build_model(args):
         dev, name=args.model, transplant=not args.raw, n_retain=64)
     if args.raw:
         print("serving RAW (untransplanted) model", flush=True)
-    elif args.cutoff != "none":
+    if args.cutoff != "none":
         from cutoffs import CUTOFFS
         cfg = CUTOFFS[args.cutoff]
         remove, protect = cfg(model, tok, dev)

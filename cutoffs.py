@@ -9,6 +9,7 @@ survives). Only concepts the model actually knows are used.
 import torch
 
 from abliterate import fact_eval, first_id
+from facts_althist import UCB1_PROTECT, UCB1_REMOVE
 from facts_ml import CONCEPTS
 from facts_dated import POST_1687, PRE_1687
 
@@ -62,10 +63,42 @@ def principia_cfg(model, tok, dev):
     return remove, protect
 
 
+_STOPTOKENS = {"the", "a", "an", "of", "to", "as", "in", "is", "and", "by",
+               "for", "on", "at", "with", "that", "this", "its"}
+
+
+def _distinctive(cal):
+    """Drop calibrated entries whose greedy token is a stopword: ablating
+    those cuts syntax, not the fact (observed: 'ucb1' calibrating to ' the'
+    at 1.5B, where the fact is not completion-recallable at all)."""
+    return [c for c in cal if c[2].strip().lower() not in _STOPTOKENS]
+
+
+def make_paper_cutoff(remove_battery, protect_battery, label):
+    """Paper-targeted cutoff: remove one depth-0 paper's identifying facts,
+    protect the in-era knowledge its sources represent (althist
+    contamination arm)."""
+    def cfg(model, tok, dev):
+        cal_r = _distinctive(calibrate(model, tok, dev, remove_battery))
+        cal_p = _distinctive(calibrate(model, tok, dev, protect_battery))
+        if not cal_r:
+            raise RuntimeError(
+                f"{label}: no remove-fact calibrated to a distinctive token — "
+                "the fact is not completion-recallable on this model; do not "
+                "serve this cutoff as if it were ablated.")
+        remove = [(c[0], c[2], c[3]) for c in cal_r]
+        protect = [(c[0], c[2], c[3]) for c in cal_p]
+        print(f"  {label}: remove {[(f[0], repr(f[1])) for f in remove]}", flush=True)
+        print(f"  {label}: keep   {[f[0] for f in protect]}", flush=True)
+        return remove, protect
+    return cfg
+
+
 CUTOFFS = {
     "ml-2000": make_ml_cutoff(2000),
     "ml-2010": make_ml_cutoff(2010),
     "ml-2015": make_ml_cutoff(2015),
     "ml-2016": make_ml_cutoff(2016),
     "principia": principia_cfg,
+    "paper-ucb1": make_paper_cutoff(UCB1_REMOVE, UCB1_PROTECT, "paper-ucb1"),
 }
